@@ -1,0 +1,124 @@
+# Resume Format in TOML
+
+[personal]
+name = "John Doe"
+title = "Software Engineer"
+email = "john.doe@email.com"
+phone = "+1 (555) 123-4567"
+location = "San Francisco, CA"
+linkedin = "linkedin.com/in/johndoe"
+github = "github.com/johndoe"
+website = "johndoe.dev"
+
+[summary]
+text = "Experienced software engineer with 5+ years of expertise in full-stack development, distributed systems, and cloud architecture. Passionate about building scalable solutions and mentoring junior developers."
+
+[[experience]]
+company = "Tech Corp Inc."
+title = "Senior Software Engineer"
+location = "San Francisco, CA"
+start_date = "2022-01"
+end_date = "present"
+highlights = [
+    "Led development of microservices architecture serving 10M+ daily users",
+    "Reduced API response time by 40% through optimization and caching strategies",
+    "Mentored team of 4 junior developers and conducted code reviews"
+]
+
+[[experience]]
+company = "StartupXYZ"
+title = "Software Engineer"
+location = "New York, NY"
+start_date = "2019-06"
+end_date = "2021-12"
+highlights = [
+    "Built RESTful APIs using Python and FastAPI",
+    "Implemented CI/CD pipelines reducing deployment time by 60%",
+    "Collaborated with product team to deliver features on schedule"
+]
+
+[[experience]]
+company = "Digital Solutions LLC"
+title = "Junior Developer"
+location = "Boston, MA"
+start_date = "2017-08"
+end_date = "2019-05"
+highlights = [
+    "Developed front-end components using React and TypeScript",
+    "Wrote unit and integration tests achieving 85% code coverage",
+    "Participated in agile ceremonies and sprint planning"
+]
+
+[[education]]
+institution = "University of California, Berkeley"
+degree = "Bachelor of Science"
+field = "Computer Science"
+graduation_date = "2017-05"
+gpa = "3.7"
+honors = ["Dean's List", "Magna Cum Laude"]
+relevant_courses = [
+    "Data Structures",
+    "Algorithms",
+    "Operating Systems",
+    "Database Systems"
+]
+
+[[education]]
+institution = "Online Learning Platform"
+degree = "Certificate"
+field = "Cloud Architecture"
+graduation_date = "2020-03"
+
+[skills]
+languages = ["Python", "JavaScript", "TypeScript", "Go", "SQL"]
+frameworks = ["React", "Node.js", "FastAPI", "Django", "Express"]
+databases = ["PostgreSQL", "MongoDB", "Redis", "Elasticsearch"]
+tools = ["Docker", "Kubernetes", "AWS", "Git", "Jenkins", "Terraform"]
+practices = ["Agile/Scrum", "TDD", "CI/CD", "Microservices", "REST APIs"]
+
+[[certifications]]
+name = "AWS Solutions Architect - Associate"
+issuer = "Amazon Web Services"
+date = "2021-06"
+credential_id = "ABC123XYZ"
+
+[[certifications]]
+name = "Certified Kubernetes Administrator"
+issuer = "CNCF"
+date = "2022-03"
+
+[[projects]]
+name = "Open Source CLI Tool"
+url = "github.com/johndoe/cli-tool"
+description = "A command-line utility for automating development workflows"
+technologies = ["Go", "Cobra", "GitHub Actions"]
+highlights = [
+    "500+ GitHub stars and 50+ contributors",
+    "Published to Homebrew and apt repositories"
+]
+
+[[projects]]
+name = "Personal Finance Tracker"
+url = "github.com/johndoe/finance-app"
+description = "Full-stack web application for tracking personal expenses"
+technologies = ["React", "Node.js", "PostgreSQL", "Docker"]
+
+[[publications]]
+title = "Scaling Microservices in Production"
+publisher = "Tech Blog"
+date = "2023-01"
+url = "techblog.com/scaling-microservices"
+
+[languages]
+English = "Native"
+Spanish = "Conversational"
+
+[[volunteer]]
+organization = "Code for Good"
+role = "Mentor"
+start_date = "2020-01"
+end_date = "present"
+description = "Teaching programming fundamentals to underprivileged youth"
+
+[references]
+available_upon_request = true
